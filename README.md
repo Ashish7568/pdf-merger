@@ -1,0 +1,3 @@
+# Pdf Meger
+This is the file to compile multiple pdfs in a single one in order. 
+Contributions are welcomed...
